@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  repo1-scraper:
+    image: asia-southeast1-docker.pkg.dev/bilbyai-dev/scrapers/oc-scraper:v1
+    container_name: repo1-scraper
+    environment:
+      - SCRAPERS_LIST=Aichi,BankOfChina
+    volumes:
+      - ./summary:/app/summary
+
+  repo2-scraper:
+    image: asia-southeast1-docker.pkg.dev/bilbyai-dev/scrapers/oc-scraper-v2:v1
+    container_name: repo2-scraper
+    environment:
+      - SCRAPERS_LIST=Aichi,BankOfChina
+    volumes:
+      - ./summary:/app/summary
