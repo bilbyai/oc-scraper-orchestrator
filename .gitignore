@@ -1,0 +1,30 @@
+# Ignore credentials and environment files
+.env
+*.json
+*.pem
+*.key
+
+# Ignore Python cache & logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Ignore virtual environments
+venv/
+.env/
+.venv/
+
+# Ignore OS-specific files
+.DS_Store
+
+# Ignore node / frontend stuff if applicable
+node_modules/
+dist/
+build/
+
+# Ignore any crawler results or data files
+*.csv
+*.xlsx
+*.db
